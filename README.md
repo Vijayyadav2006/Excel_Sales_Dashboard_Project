@@ -8,7 +8,7 @@ I created an interactive dashboard using Pivot Tables, Pivot Charts and Slicers.
 
 ## Dashboard
 
-![ABC Executive Summary Dashboard](./image.png)
+![ABC Executive Summary Dashboard](./Screenshot%202026-12-15%20220816.png)
 
 
 ## Dashboard Features
